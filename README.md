@@ -77,6 +77,13 @@ npm run dev
 
 ---
 
+## Links
+
+- Live Demo (Frontend): http://localhost:5173/
+- API Base URL (Backend): http://localhost:4000/clients
+
+---
+
 ## Author
 
 LivelyLi0816
